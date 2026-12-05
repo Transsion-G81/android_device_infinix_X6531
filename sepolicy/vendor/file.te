@@ -37,3 +37,6 @@ type sysfs_OTG_CTL_file, fs_type, sysfs_type;
 # NFC (X6531B)
 type sysfs_chip_name, fs_type, sysfs_type;
 type secure_element_vendor_data_file, file_type, data_file_type;
+
+# Bypass charging
+type sysfs_aichg_file, fs_type, sysfs_type;
