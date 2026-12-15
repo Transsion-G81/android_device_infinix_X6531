@@ -436,7 +436,6 @@ PRODUCT_PACKAGES += \
     android.hardware.wifi.supplicant@1.4.vendor \
     wpa_supplicant \
     hostapd \
-    libwifi-hal-wrapper:64 \
     android.hardware.wifi-service
 
 # Debugging
