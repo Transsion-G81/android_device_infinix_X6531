@@ -48,3 +48,4 @@ vendor.tee.googlekey.status                          u:object_r:vendor_mtk_trust
 persist.vendor.nfc.                                  u:object_r:vendor_nfc_prop:s0
 vendor.tms.nfc.                                      u:object_r:vendor_tms_nfc_prop:s0
 persist.vendor.tran_nfc_chip_manufacturer            u:object_r:vendor_tran_nfc_chip_prop:s0
+ro.vendor.dts.    u:object_r:vendor_dts_prop:s0
