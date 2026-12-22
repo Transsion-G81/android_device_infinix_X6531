@@ -21,7 +21,7 @@ $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 PRODUCT_DEVICE := X6531
 PRODUCT_MANUFACTURER := Infinix
 PRODUCT_BRAND := Infinix
-PRODUCT_MODEL := Infinix Hot 50I
+PRODUCT_MODEL := Infinix X6531
 
 PRODUCT_SYSTEM_NAME := X6531B-OP
 PRODUCT_SYSTEM_DEVICE := X6531B
