@@ -194,8 +194,9 @@ PRODUCT_PACKAGES += \
     libruy.vendor \
     libtextclassifier_hash.vendor
     
-# NFC (X6531B only): TMS/THN31 controller, so this block is gated on PRODUCT_NAME.
-ifneq ($(filter lineage_X6531B,$(PRODUCT_NAME)),)
+# NFC (X6531B only): TMS/THN31 controller, so this block is gated on TARGET_PRODUCT.
+# PRODUCT_NAME is cleared while inherited product makefiles are evaluated.
+ifneq ($(filter lineage_X6531B,$(TARGET_PRODUCT)),)
 
 # RRO for com.android.nfc (enable_secure_nfc_support for the eSE/UICC routes
 # in libnfc-tms.conf).
